@@ -27,12 +27,14 @@ import History from "./pages/history/History";
 import Progress from "./pages/progress/Progress";
 import Settings from "./pages/settings/Settings";
 import WeeklyCheckIn from "./pages/weekly-checkin/WeeklyCheckIn";
+
 // FULL SCREEN LOADING
 
 function FullScreenLoading({ message }) {
   return (
-    <div className="min-h-dvh bg-[#FAF8F5]
-      flex items-center justify-center">
+    <div className="min-h-dvh bg-background
+      text-foreground flex items-center
+      justify-center">
 
       <LoadingState message={message} />
 
@@ -44,8 +46,9 @@ function FullScreenLoading({ message }) {
 
 function FullScreenError({ message, onRetry }) {
   return (
-    <div className="min-h-dvh bg-[#FAF8F5]
-      flex items-center justify-center p-5">
+    <div className="min-h-dvh bg-background
+      text-foreground flex items-center
+      justify-center p-5">
 
       <div className="w-full max-w-sm">
 
